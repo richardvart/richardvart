@@ -1,6 +1,6 @@
 # Hello, I'm Richard
 
-I'm a project and change manager based in North Yorkshire, UK. I work on HR, payroll,time and attendance projects.
+I'm a project and change manager based in North Yorkshire, UK. I work on HR, payroll, time and attendance projects.
 
 I spent more than 25 years in HR before moving into project work. That helps me spot problems early, because I know how the work gets done day to day.
 
