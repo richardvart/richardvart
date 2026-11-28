@@ -10,7 +10,7 @@ Prior to specialising in projects, I spent more than 25 years in HR operations a
 I plan and run projects that change how people are hired, paid and managed.
 
 - HR, payroll, time and attendance system projects
-- Moving hr and payroll to new platforms or provider
+- Moving HR and payroll to new platforms or provider
 - Process improvement
 - Organisational change, including acquisitions and TUPE transfers
 
