@@ -1,21 +1,23 @@
-# Hello, I'm Richard
+# Hello, I'm Richard, a HR and Payroll Transformation Lead
 
-I'm a project and change manager based in North Yorkshire, UK. I work on HR, payroll, time and attendance projects.
+I lead programmes and transformations for global organisations from
+ my base in North Yorkshire, UK. I work on HR, payroll, time and attendance projects.
 
-I spent more than 25 years in HR before moving into project work. That helps me spot problems early, because I know how the work gets done day to day.
+Prior to soecialising in projects, i spent more than 25 years in HR operations and leadership. This enables me to add value and help spot risks early, because I know how the work gets done day to day.
 
 ## What I do
 
 I plan and run projects that change how people are hired, paid and managed.
 
 - HR, payroll, time and attendance system projects
-- Moving payroll to a new platform or provider
+- Moving hr and payroll to new platforms or provider
 - Process improvement
 - Organisational change, including acquisitions and TUPE transfers
 
 ## How I work
 
 - Keep the plan simple and share it early
+- Work in public
 - Track risks and decisions in one place and review them every week
 - Report the same way every week, good news or bad
 - Talk to the people who will do the work, not just the people who sign it off
