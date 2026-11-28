@@ -3,7 +3,7 @@
 I lead programmes and transformations for global organisations from
  my base in North Yorkshire, UK. I work on HR, payroll, time and attendance projects.
 
-Prior to soecialising in projects, i spent more than 25 years in HR operations and leadership. This enables me to add value and help spot risks early, because I know how the work gets done day to day.
+Prior to specialising in projects, i spent more than 25 years in HR operations and leadership. This enables me to add value and help spot risks early, because I know how the work gets done day to day.
 
 ## What I do
 
